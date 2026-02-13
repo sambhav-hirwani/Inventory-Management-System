@@ -41,3 +41,11 @@ The system allows admin users to manage products and staff users to view invento
 ![Admin](screenshots/admin.png)
 ![Products](screenshots/products.png)
 ![Low Stock](screenshots/lowstock.png)
+![Add Product](screenshots/addProduct.png)
+
+## Database Setup
+1. Open phpMyAdmin.
+2. Create a new database named `inventory_db`.
+3. Import the provided SQL file from the `database` folder.
+4. Start Apache & MySQL in XAMPP.
+5. Access the project at: http://localhost/inventory_system/
